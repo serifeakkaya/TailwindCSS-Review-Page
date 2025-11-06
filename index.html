@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TailwindCSS Review Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Custom font weight for purple bold text in hero */
+      .font-purple-bold {
+        font-weight: 700;
+        color: #7c3aed;
+      }
+    </style>
+</head>
+<body class="bg-gray-200 font-sans text-gray-900">
+
+    <!-- Header -->
+    <header class="bg-gray-300 px-4 py-3 flex items-center justify-between">
+        <nav class="flex space-x-6">
+            <a href="#" class="text-purple-700 border-b-2 border-purple-700 pb-1">Link</a>
+            <a href="#" class="text-gray-600 hover:text-purple-700">Link</a>
+            <a href="#" class="text-gray-600 hover:text-purple-700">Link</a>
+        </nav>
+        <div class="flex items-center space-x-4">
+            <svg class="w-6 h-6 text-purple-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"  stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M14.31 8a4 4 0 0 1 1.91 1.59"></path><path d="M9.69 16a4 4 0 0 1-1.9-1.59"></path></svg>
+            <input type="search" placeholder="Search..." class="rounded border border-gray-400 px-3 py-1 text-gray-700 focus:outline-none" />
+            <button class="bg-purple-700 text-white py-1 px-4 rounded hover:bg-purple-600">Log in</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gray-300 text-center py-16 px-6">
+        <h1 class="text-2xl font-bold mb-3 leading-tight">
+            Quisquam necessita vel 
+            <span class="font-purple-bold text-purple-700">laborum doloribus</span> delectus
+        </h1>
+        <p class="mb-6 text-sm text-gray-700 max-w-xl mx-auto">
+            Cupiditate minima voluptate temporibus quia? Architecto beatae esse ab amet vero eaque explicabo!
+        </p>
+        <div class="space-x-3">
+            <button class="bg-purple-700 text-white px-6 py-2 rounded hover:bg-purple-600 font-semibold">Get started</button>
+            <a href="#" class="text-gray-800 hover:underline">Learn more</a>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="bg-gray-100 py-12 px-6">
+        <h2 class="text-center text-xl font-bold mb-10">
+            What our customers are saying about us
+        </h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
+            <!-- Review Card -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="p-6">
+                    <p class="italic mb-4 relative text-gray-700 before:content-['“'] after:content-['”'] before:absolute before:-left-2 before:text-purple-600 after:absolute after:-right-2 after:text-purple-600">
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptatibus quibusdam, eligendi exercitationem molestias possimus facere.
+                    </p>
+                </div>
+                <div class="bg-purple-700 text-white text-center p-5">
+                    <img src="https://picsum.photos/60?random=1" alt="Reviewer" class="w-12 h-12 rounded-full mx-auto mb-2 object-cover" />
+                    <p class="font-semibold">Distinctio Animi</p>
+                    <p class="text-xs uppercase tracking-widest text-purple-300">Aliquam Illum</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="p-6">
+                    <p class="italic mb-4 relative text-gray-700 before:content-['“'] after:content-['”'] before:absolute before:-left-2 before:text-purple-600 after:absolute after:-right-2 after:text-purple-600">
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptatibus quibusdam, eligendi exercitationem molestias possimus facere.
+                    </p>
+                </div>
+                <div class="bg-purple-700 text-white text-center p-5">
+                    <img src="https://picsum.photos/60?random=2" alt="Reviewer" class="w-12 h-12 rounded-full mx-auto mb-2 object-cover" />
+                    <p class="font-semibold">Distinctio Animi</p>
+                    <p class="text-xs uppercase tracking-widest text-purple-300">Aliquam Illum</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="p-6">
+                    <p class="italic mb-4 relative text-gray-700 before:content-['“'] after:content-['”'] before:absolute before:-left-2 before:text-purple-600 after:absolute after:-right-2 after:text-purple-600">
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptatibus quibusdam, eligendi exercitationem molestias possimus facere.
+                    </p>
+                </div>
+                <div class="bg-purple-700 text-white text-center p-5">
+                    <img src="https://picsum.photos/60?random=3" alt="Reviewer" class="w-12 h-12 rounded-full mx-auto mb-2 object-cover" />
+                    <p class="font-semibold">Distinctio Animi</p>
+                    <p class="text-xs uppercase tracking-widest text-purple-300">Aliquam Illum</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="p-6">
+                    <p class="italic mb-4 relative text-gray-700 before:content-['“'] after:content-['”'] before:absolute before:-left-2 before:text-purple-600 after:absolute after:-right-2 after:text-purple-600">
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptatibus quibusdam, eligendi exercitationem molestias possimus facere.
+                    </p>
+                </div>
+                <div class="bg-purple-700 text-white text-center p-5">
+                    <img src="https://picsum.photos/60?random=4" alt="Reviewer" class="w-12 h-12 rounded-full mx-auto mb-2 object-cover" />
+                    <p class="font-semibold">Distinctio Animi</p>
+                    <p class="text-xs uppercase tracking-widest text-purple-300">Aliquam Illum</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Form -->
+    <section class="flex justify-center py-16 px-4 bg-gray-200">
+        <form class="bg-white p-8 rounded-lg shadow-md w-full max-w-md">
+            <h3 class="text-xl font-bold mb-6">Contact us</h3>
+
+            <label class="block text-sm mb-2 font-semibold" for="name">Name</label>
+            <input id="name" type="text" placeholder="Your name" class="block w-full rounded-md bg-gray-100 border border-gray-300 py-2 px-3 mb-4 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-600" />
+
+            <label class="block text-sm mb-2 font-semibold" for="email">Email</label>
+            <input id="email" type="email" placeholder="Your email" class="block w-full rounded-md bg-gray-100 border border-gray-300 py-2 px-3 mb-4 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-600" />
+
+            <label class="block text-sm mb-2 font-semibold" for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="Message..." class="block w-full rounded-md bg-gray-100 border border-gray-300 py-2 px-3 mb-6 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-600"></textarea>
+
+            <button type="submit" class="w-full bg-purple-700 text-white py-3 rounded-md font-bold hover:bg-purple-600 transition">
+                Send
+            </button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-300 flex justify-between items-center px-10 py-6 max-w-6xl mx-auto">
+        <nav class="space-x-6 text-gray-900">
+            <a href="#" class="hover:underline">Shop</a>
+            <a href="#" class="hover:underline">About</a>
+            <a href="#" class="hover:underline">Blog</a>
+            <a href="#" class="hover:underline">Pricing</a>
+            <a href="#" class="hover:underline">Contact</a>
+        </nav>
+
+        <div class="flex space-x-4 text-white">
+            <a href="#" class="bg-purple-700 p-3 rounded-full hover:bg-purple-600" aria-label="Instagram">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zM5 7c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2v10c0 1.1-.9 2-2 2H7c-1.1 0-2-.9-2-2V7z"/><circle cx="12" cy="12" r="3"/></svg>
+            </a>
+            <a href="#" class="bg-purple-700 p-3 rounded-full hover:bg-purple-600" aria-label="Pinterest">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M8 2a6 6 0 1 0-3.672 10.567A5.993 5.993 0 0 1 7.394 21c.067-1.072.841-3.815.841-3.815s-.11-.225-.11-.558c0-.523.3-.914.672-.914.314 0 .466.235.466.516 0 .314-.2.785-.304 1.223-.086.334.175.606.52.606  .625 0 1.104-1.625 1.104-3.571 0-1.857-1.32-3.155-3.205-3.155-2.183 0-3.537 1.633-3.537 3.317 0 .656.25 1.362.562 1.745a.23.23 0 0 1 .053.222c-.057.25-.186.8-.212.91a.797.797 0 0 1-.21.34c-.051.02-.117.007-.141-.035a8.978 8.978 0 0 1-1.583-3.907c-.086-.364-.027-.615.22-.862A3.964 3.964 0 0 1 5 8c.854 0 1.436.639 1.436 1.425 0 1.235-.838 2.066-.838 2.066s.282 1.188.334 1.417c.048.246-.02.527-.156.756a.446.446 0 0 1-.442.234c-1.452-.276-2.418-1.629-2.418-3.328 0-2.541 2.112-4.691 4.742-4.691 2.486 0 4.31 1.801 4.31 4.216 0 2.2-1.387 3.972-3.319 3.972-.65 0-1.26-.343-1.471-.704l-.4 1.52c-.146.567-.543 1.277-.808 1.71a8.454 8.454 0 0 1-1.116 1.331v-.005z"/></svg>
+            </a>
+            <a href="#" class="bg-purple-700 p-3 rounded-full hover:bg-purple-600" aria-label="Twitter">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M22.46 6c-.77.35-1.5.6-2.27.7a4.15 4.15 0 0 0 1.84-2.27 8.24 8.24 0 0 1-2.64 1 4.13 4.13 0 0 0-7 3.76A11.65 11.65 0 0 1 3.16 4.3a4.13 4.13 0 0 0 1.28 5.5 4 4 0 0 1-1.87-.52v.05a4.13 4.13 0 0 0 3.32 4.05 4.16 4.16 0 0 1-1.86.07 4.14 4.14 0 0 0 3.85 2.87 8.28 8.28 0 0 1-5.12 1.78A8.43 8.43 0 0 1 2 18.16a11.7 11.7 0 0 0 6.29 1.85c7.55 0 11.68-6.25 11.68-11.68 0-.18-.01-.35-.02-.52A8.29 8.29 0 0 0 22.46 6z"/></svg>
+            </a>
+            <a href="#" class="bg-purple-700 p-3 rounded-full hover:bg-purple-600" aria-label="Facebook">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.5 9.87v-7h-3v-3h3v-2.3c0-3 1.8-4.7 4.5-4.7a18.4 18.4 0 0 1 2.7.23v3h-1.5c-1.1 0-1.4.7-1.4 1.4V12h3l-.5 3h-2.5v7A10 10 0 0 0 22 12"/></svg>
+            </a>
+            <a href="#" class="bg-purple-700 p-3 rounded-full hover:bg-purple-600" aria-label="Google">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M21.35 11.1h-9.18v2.79h5.2c-.23 1.07-.92 2-1.97 2.62v2.17h3.18c1.87-1.73 2.94-4.27 2.94-7.26 0-.51-.04-1-.12-1.53zM12.17 21.42c2.54 0 4.67-.84 6.23-2.27l-3-2.6c-.83.55-1.9.88-3.23.88-2.5 0-4.62-1.69-5.38-3.96H3.63v2.49c1.55 2.99 4.7 5.46 8.54 5.46zM6.79 14.56a5.253 5.253 0 0 1 0-5.08V6H3.62a9.997 9.997 0 0 0 0 12l3.17-3.44zM12.17 6.52c1.32 0 2.47.45 3.4 1.34l2.55-2.55C16.81 3.9 14.69 3 12.17 3a8.55 8.55 0 0 0-8.54 8.54v2.49h3.16a5.252 5.252 0 0 1 5.38-7.51z"/></svg>
+            </a>
+        </div>
+    </footer>
+
+</body>
+</html>
